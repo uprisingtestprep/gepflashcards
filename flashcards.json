@@ -1,0 +1,3002 @@
+[
+ {
+  "chapter": 1,
+  "front": "What is homeostenosis?",
+  "back": "The narrowing of physiologic reserve with age, so stressors are tolerated poorly.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Systolic pressure warning threshold for possible shock in older trauma patients?",
+  "back": "Below 110 mm Hg.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Rough maximum heart rate estimate by age?",
+  "back": "220 minus age in years; many older patients have less.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Why does new atrial fibrillation drop output sharply in older hearts?",
+  "back": "Stiff ventricles depend more on atrial contraction to fill.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "What is closing capacity and why does it matter with age?",
+  "back": "Lung volume where small airways close; it exceeds resting volume supine in middle age, causing poor oxygenation.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Which monitor shows hypoventilation earliest during sedation?",
+  "back": "Continuous waveform capnography.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Cockcroft-Gault creatinine clearance formula?",
+  "back": "(140 minus age) x weight in kg / (72 x serum creatinine), times 0.85 for women.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Why can serum creatinine look normal despite low kidney function in older adults?",
+  "back": "Muscle mass, the source of creatinine, is reduced.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "How does more body fat in old age affect fat-soluble drugs?",
+  "back": "They accumulate and last longer.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Clinical Frailty Scale score meaning moderate frailty?",
+  "back": "6: needs help with bathing and all outside activities.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Usual Clinical Frailty Scale cut point for frailty?",
+  "back": "5 or higher.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "What does a FRAIL scale score of 3 to 5 indicate?",
+  "back": "Frailty; 1 to 2 indicates prefrailty.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "What does a 4AT score of 4 or more suggest?",
+  "back": "Possible delirium, with or without cognitive impairment.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "How often should immobile older patients be repositioned?",
+  "back": "At least every 2 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Which tube or procedure maneuvers can trigger vagal bradycardia?",
+  "back": "Urinary catheter insertion, rectal disimpaction, and nasogastric tube passage.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Screening tool with 6 items for older ED patients at risk of adverse outcomes?",
+  "back": "Identification of Seniors At Risk (ISAR); 2 or more positive suggests higher risk.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Three requirements for valid informed consent?",
+  "back": "Capacity, adequate information, and voluntary choice.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Four abilities assessed for decision-making capacity?",
+  "back": "Understand, appreciate, reason, and express a consistent choice.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Capacity versus competence?",
+  "back": "Capacity is a clinical, decision-specific judgment; competence is a legal court determination.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Who usually has priority as surrogate decision maker?",
+  "back": "A health care agent appointed by the patient (durable power of attorney for health care).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "What is substituted judgment?",
+  "back": "The surrogate decides as the patient would have decided.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "When does the emergency exception to consent apply?",
+  "back": "No capacity, serious harm from delay, no surrogate reachable, and no known refusal.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Does a DNR order mean do not treat?",
+  "back": "No; it addresses cardiac arrest, not other treatments.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "What is a POLST form?",
+  "back": "A portable set of medical orders on CPR and treatment level that staff can act on immediately.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "How does a living will differ from portable medical orders?",
+  "back": "It states preferences for future situations but is not an immediately actionable order.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Best way to confirm understanding of consent?",
+  "back": "Teach-back, with the patient explaining the plan in their own words.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Who should interpret for consent across a language barrier?",
+  "back": "A qualified medical interpreter, not family except in true emergencies.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "What does REMAP stand for?",
+  "back": "Reframe, expect emotion, map values, align, plan.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "What is a time-limited trial?",
+  "back": "Treatment for an agreed period with defined markers of success or failure before reassessing.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "What should be done if elder mistreatment is suspected?",
+  "back": "Interview privately, document objectively, and report according to state law.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Does a capable patient's earlier intubation refusal still apply if she becomes unresponsive?",
+  "back": "Yes; it remains binding.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "The best case, worst case approach describes what?",
+  "back": "The likely best, worst, and most likely courses in the patient's daily life.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Core features of delirium in the CAM?",
+  "back": "Acute onset or fluctuation and inattention, plus disorganized thinking or altered consciousness.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Which delirium subtype is most often missed?",
+  "back": "Hypoactive delirium.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Name the four parts of the 4AT.",
+  "back": "Alertness, orientation (AMT4), attention, and acute change or fluctuating course.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "First step when an older patient becomes agitated mid-procedure?",
+  "back": "Stop and look for causes such as pain, hypoxemia, retention, hypoglycemia, or toxicity.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "What does PAINAD assess?",
+  "back": "Breathing, vocalization, facial expression, body language, and consolability, each 0 to 2.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Haloperidol dose for severe agitated delirium in older adults?",
+  "back": "About 0.25 to 0.5 mg, cautiously repeated with a low daily total.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "QTc level that argues against haloperidol?",
+  "back": "Above 500 milliseconds.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Which antipsychotic is preferred in Lewy body or Parkinson disease if unavoidable?",
+  "back": "Very low-dose quetiapine.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "When are benzodiazepines appropriate in delirium?",
+  "back": "Alcohol or benzodiazepine withdrawal, or seizures.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Positions to avoid after posterior-approach hip arthroplasty?",
+  "back": "Flexion beyond 90 degrees, adduction past midline, and internal rotation.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "How to protect heels from pressure?",
+  "back": "Float them with a pillow under the calves.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "ISTAP type 1 skin tear?",
+  "back": "No skin loss; the flap can be repositioned over the wound.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "ISTAP type 3 skin tear?",
+  "back": "Total flap loss.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Which adhesive is gentlest on fragile skin?",
+  "back": "Silicone-based tape or dressings.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "How can a hearing-impaired patient without aids be helped?",
+  "back": "Use a pocket amplifier or stethoscope, face the patient, speak slowly and low.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "What is elderspeak and why avoid it?",
+  "back": "Infantilizing speech; it increases resistance to care in dementia.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Which procedures sites make anticoagulant bleeding most dangerous?",
+  "back": "Spinal canal, eye, pericardium, deep neck and paravertebral spaces.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Urgent warfarin reversal for major bleeding?",
+  "back": "4-factor prothrombin complex concentrate plus intravenous vitamin K.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "4F-PCC dose for INR 2 to less than 4?",
+  "back": "25 units per kg (maximum 2,500 units).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "4F-PCC dose for INR above 6?",
+  "back": "50 units per kg (maximum 5,000 units).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Specific reversal agent for dabigatran?",
+  "back": "Idarucizumab 5 g IV (two 2.5 g doses).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Status of andexanet alfa in the United States?",
+  "back": "Withdrawn at the end of 2025; 4F-PCC is usual for Xa inhibitor bleeding.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Does a normal PT exclude an apixaban effect?",
+  "back": "No.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Which test essentially excludes significant dabigatran?",
+  "back": "A normal thrombin time.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "ASRA hold before neuraxial block after therapeutic apixaban or rivaroxaban?",
+  "back": "About 72 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Time after therapeutic LMWH before neuraxial needle?",
+  "back": "24 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Protamine dose for unfractionated heparin?",
+  "back": "About 1 mg per 100 units of recent heparin, maximum 50 mg, given slowly.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Protamine for enoxaparin given within 8 hours?",
+  "back": "About 1 mg per 1 mg enoxaparin, with only partial reversal.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Typical neuraxial hold for clopidogrel and prasugrel?",
+  "back": "Clopidogrel 5 to 7 days; prasugrel 7 to 10 days.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Is platelet transfusion recommended for antiplatelet-related intracranial hemorrhage without surgery?",
+  "back": "No; it has been associated with worse outcomes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Apixaban atrial fibrillation dose reduction criteria?",
+  "back": "Two of: age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "New back pain and leg weakness after lumbar puncture on anticoagulant: action?",
+  "back": "Emergency spinal MRI and neurosurgical consultation.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Foundation analgesic for older adults?",
+  "back": "Acetaminophen.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Common maximum daily acetaminophen in frail older adults?",
+  "back": "3 g.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Beers Criteria advice on ketorolac in older adults?",
+  "back": "Avoid it, along with indomethacin.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "NSAIDs should be avoided below what creatinine clearance?",
+  "back": "30 mL per minute.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Why avoid morphine in kidney impairment?",
+  "back": "Morphine-6-glucuronide accumulates, causing sedation and respiratory depression.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Why avoid meperidine?",
+  "back": "Its metabolite causes seizures and delirium.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Key risks of tramadol?",
+  "back": "Seizures, hyponatremia, hypoglycemia, and serotonin syndrome.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Starting IV fentanyl dose in opioid-naive older adults?",
+  "back": "About 25 micrograms (0.5 micrograms per kg).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Low-dose ketamine analgesia dose?",
+  "back": "0.1 to 0.3 mg per kg over 10 to 15 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Maximum plain lidocaine dose?",
+  "back": "About 4.5 mg per kg (up to 300 mg), lower in frail patients.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Milligrams per mL in 1 percent lidocaine?",
+  "back": "10 mg per mL.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Early neurologic signs of LAST?",
+  "back": "Perioral numbness, metallic taste, tinnitus, dizziness, agitation.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Lipid emulsion bolus for a patient under 70 kg?",
+  "back": "1.5 mL per kg of 20 percent emulsion over 2 to 3 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Epinephrine dose limit during LAST cardiac arrest?",
+  "back": "No more than 1 microgram per kg per dose.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "How to reduce lidocaine injection pain?",
+  "back": "Small needle, slow injection, warmed and bicarbonate-buffered solution.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Which agent is preferred for seizures from LAST?",
+  "back": "A benzodiazepine.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Is fasting time a reason to delay urgent ED procedural sedation?",
+  "back": "No; it alone should not delay it, though aspiration risk is weighed.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Purpose of capnography during sedation?",
+  "back": "Detect apnea, hypoventilation, and obstruction early.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "How often to check blood pressure during sedation?",
+  "back": "Every 3 to 5 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Initial propofol sedation dose in older adults?",
+  "back": "About 0.5 mg per kg (0.25 in frail), then about 0.25 mg per kg every 2 to 3 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Typical etomidate sedation dose?",
+  "back": "About 0.1 mg per kg.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Common dissociative ketamine dose?",
+  "back": "About 1 mg per kg IV over 30 to 60 seconds.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Why is midazolam a poor choice in older adults?",
+  "back": "Prolonged effect, accumulation, paradoxical agitation, and delirium.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Flumazenil main risk?",
+  "back": "Seizures in benzodiazepine-dependent patients.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Which sedatives have no reversal agent?",
+  "back": "Propofol, etomidate, and ketamine.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "First steps for hypoventilation under sedation?",
+  "back": "Stimulate, stop drug, open airway, give oxygen, then bag-mask if needed.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Drug delaying gastric emptying to ask about before sedation?",
+  "back": "GLP-1 receptor agonists such as semaglutide.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "ASA class III means what?",
+  "back": "Severe systemic disease; more caution or anesthesia help.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "What does a do-not-intubate order mean for sedation?",
+  "back": "Sedation is possible but depth and rescue steps must be agreed in advance.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Discharge after sedation requires what?",
+  "back": "Return to baseline breathing and mental status and a responsible caregiver.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Which sedation suits a frail patient with severe aortic stenosis needing cardioversion?",
+  "back": "Etomidate at about 0.1 mg per kg with close monitoring.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 6,
+  "front": "Phenylephrine push dose for sedation hypotension?",
+  "back": "50 to 100 micrograms IV.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Why give an early nerve block for an older adult's hip fracture?",
+  "back": "It relieves pain with far less systemic drug, lowering delirium, hypoventilation and opioid side effects as part of multimodal analgesia.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "What must be documented before any peripheral nerve block?",
+  "back": "Baseline sensory, motor and pulse findings in the limb or region, because new deficits are masked once the anesthetic works.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Which hip block tends to best preserve quadriceps strength?",
+  "back": "The pericapsular nerve group (PENG) block at modest volume, placed deep to the psoas tendon.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Where is local anesthetic placed for a fascia iliaca block?",
+  "back": "Beneath the fascia iliaca, over the iliacus muscle, lateral to the femoral nerve and artery.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Milligrams per mL in 0.2 percent ropivacaine and 0.25 percent bupivacaine?",
+  "back": "0.2 percent is 2 mg/mL; 0.25 percent is 2.5 mg/mL.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Commonly cited plain maximum doses of lidocaine, bupivacaine and ropivacaine?",
+  "back": "About 4.5, 2.5 and 3 mg/kg; often reduced 20 to 30 percent in frail older patients.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Early symptoms of local anesthetic systemic toxicity?",
+  "back": "Tinnitus, metallic taste, perioral numbness, restlessness or new confusion, then seizures and arrhythmias.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Lipid emulsion dosing for local anesthetic toxicity in a patient over 70 kg?",
+  "back": "100 mL of 20 percent over 2 to 3 minutes, then 200 to 250 mL over 15 to 20 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Lipid emulsion dosing for local anesthetic toxicity under 70 kg?",
+  "back": "1.5 mL/kg bolus of 20 percent, then 0.25 mL/kg per minute, up to about 12 mL/kg total.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Which drugs are avoided during local anesthetic systemic toxicity resuscitation?",
+  "back": "Vasopressin, calcium channel blockers, beta blockers and further local anesthetics; keep epinephrine at 1 mcg/kg or less.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Which chest wall block suits lateral and anterior rib fractures?",
+  "back": "The serratus anterior plane block at about the fourth or fifth rib in the midaxillary line.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Which block suits posterior multilevel rib fractures?",
+  "back": "The erector spinae plane block, needle to the tip of a transverse process.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "How do anticoagulant rules differ for deep and superficial blocks?",
+  "back": "Deep blocks such as paravertebral or lumbar plexus follow neuraxial timing; fascial plane blocks are individualized.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "No injectate visible on ultrasound while injecting. What should you do?",
+  "back": "Stop, relocate the needle tip and consider intravascular placement before any further injection.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "New dyspnea after a serratus block: what is the next step?",
+  "back": "Support oxygenation and assess promptly for pneumothorax with lung ultrasound.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 7,
+  "front": "Precaution after a block that may weaken the leg?",
+  "back": "Fall precautions and no unassisted transfers until strength is rechecked.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Which ultrasound probe for veins and nerves, and at what frequency?",
+  "back": "High-frequency linear, about 5 to 15 MHz.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Which probes suit the abdomen and the heart?",
+  "back": "Curvilinear (about 2 to 5 MHz) for abdomen; phased array (about 1 to 5 MHz) for heart.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Out-of-plane needle guidance main pitfall?",
+  "back": "The bright dot may be shaft while the tip has passed beyond; slide or tilt to follow the true tip.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "How much of a catheter should lie within a deep vein?",
+  "back": "At least half, which usually needs a 4.5 to 6 cm catheter.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Causes of absent lung sliding other than pneumothorax?",
+  "back": "Apnea, main-stem intubation, bullous emphysema, pleural adhesions and prior pleurodesis.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Most specific ultrasound sign of pneumothorax?",
+  "back": "The lung point, where sliding and non-sliding lung alternate with breathing.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "How many B-lines in one space suggest interstitial process?",
+  "back": "3 or more, especially in multiple zones bilaterally.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Which structure must be identified before thoracentesis?",
+  "back": "The diaphragm, to separate the chest from the liver or spleen.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Where should a pleural needle pass relative to the rib?",
+  "back": "Just above the superior edge of the rib, avoiding the neurovascular bundle.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Aortic diameter defining abdominal aortic aneurysm?",
+  "back": "3 cm or more, measured outer wall to outer wall.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Does absent free fluid exclude ruptured aortic aneurysm?",
+  "back": "No; rupture is often retroperitoneal and unseen on bedside ultrasound.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Formula for bedside bladder volume estimate?",
+  "back": "Length times width times depth (cm) times about 0.52.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "What vessel should be sought before paracentesis?",
+  "back": "The inferior epigastric artery and collaterals, using color Doppler.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Ultrasound clue to necrotizing soft tissue infection?",
+  "back": "Gas with dirty shadowing along fascia; needs urgent surgery and antibiotics.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Before incising a swelling near an arterial puncture, what must be excluded?",
+  "back": "Pseudoaneurysm, using color Doppler.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 8,
+  "front": "Common mimic of a small pericardial effusion in older adults?",
+  "back": "Epicardial fat pad: speckled, anterior and moving with the heart.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 9,
+  "front": "Oxygen target for most acutely ill older adults?",
+  "back": "About 92 to 96 percent (many guidelines use 94 to 98 percent).",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Oxygen target for patients at risk of carbon dioxide retention?",
+  "back": "88 to 92 percent, with an early blood gas.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Approximate FiO2 range of nasal cannula at 1 to 6 L per minute?",
+  "back": "About 24 to 44 percent.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "High-flow nasal cannula maximum flow and FiO2 range?",
+  "back": "Up to about 60 L per minute; FiO2 0.21 to 1.0.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "How is the ROX index calculated?",
+  "back": "Saturation divided by FiO2, then divided by respiratory rate.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "ROX value linked to lower intubation risk?",
+  "back": "4.88 or higher at 2, 6 or 12 hours.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Strongest indications for noninvasive ventilation?",
+  "back": "Acidotic hypercapnic COPD exacerbation and acute cardiogenic pulmonary edema.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "COPD gas values supporting bilevel ventilation?",
+  "back": "pH 7.35 or lower with carbon dioxide above 45 mmHg.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Main contraindications to noninvasive ventilation?",
+  "back": "Arrest, unprotected airway, vomiting, facial trauma, upper airway obstruction, untreated pneumothorax, instability.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Typical starting bilevel pressures?",
+  "back": "Inspiratory 10, expiratory 4 to 5 cm of water, then titrate.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "When should a gas be repeated after starting bilevel support?",
+  "back": "At about 1 hour, sooner if deteriorating.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "HACOR score threshold predicting NIV failure?",
+  "back": "Above 5 after 1 hour suggests high risk of failure.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Above what mask pressure does gastric insufflation risk rise?",
+  "back": "About 20 to 25 cm of water.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "First-line relief of air hunger in a comfort-focused older patient?",
+  "back": "Small titrated opioid doses, a fan, upright positioning and a calm presence.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "Why is morphine used cautiously in kidney disease?",
+  "back": "Active metabolites accumulate; use smaller doses or another opioid.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 9,
+  "front": "What should a patient on home CPAP receive after admission with a fracture?",
+  "back": "Their usual settings and mask, with monitoring, especially if opioids are given.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "What does MOANS stand for in difficult mask ventilation?",
+  "back": "Mask seal, Obesity or obstruction, Age over 55, No teeth, Stiffness.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Best mask technique for a sunken older face?",
+  "back": "Two-person, two-hand grip that lifts the jaw into the mask.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Rescue breathing rate for an adult with a pulse?",
+  "back": "One breath every 6 seconds, about 10 per minute.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Target tidal volume during mask ventilation?",
+  "back": "About 6 to 7 mL per kg predicted body weight with visible chest rise.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Should dentures be removed for bag-mask ventilation?",
+  "back": "No, leave well-fitting dentures in; remove before laryngoscopy or if loose.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "When is a nasopharyngeal airway avoided?",
+  "back": "Suspected basal skull or midface fracture; caution with anticoagulation.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "How do you size an oropharyngeal airway?",
+  "back": "Corner of the mouth to the angle of the jaw.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "i-gel weight ranges for sizes 3, 4 and 5?",
+  "back": "About 30 to 60 kg, 50 to 90 kg, and over 90 kg.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Maximum recommended inflatable laryngeal mask cuff pressure?",
+  "back": "About 60 cm of water, preferably the lowest sealing pressure.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Best confirmation that a supraglottic airway ventilates the lungs?",
+  "back": "A persistent waveform on continuous capnography.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "How should a laryngectomy patient be ventilated?",
+  "back": "Through the neck stoma, not by face mask.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "What happens with over-vigorous bagging in obstructive lung disease?",
+  "back": "Air trapping raises chest pressure and drops blood pressure; disconnect and slow the rate.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Compression to breath ratio without an advanced airway?",
+  "back": "30 compressions to 2 breaths.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Approach when mask ventilation fails?",
+  "back": "Reposition, adjuncts, two people, check equipment, then supraglottic device and prepare surgical airway.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "Cannot intubate, cannot oxygenate: what next?",
+  "back": "Declare it and perform front of neck access (cricothyrotomy).",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 10,
+  "front": "How should naloxone be titrated in an older adult with opioid-related slow breathing?",
+  "back": "Small steps such as 0.04 to 0.1 mg IV until breathing is adequate.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "What does a shock index above about 0.8 to 0.9 signal before intubation?",
+  "back": "Higher risk of postintubation hypotension; resuscitate first.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Why can a normal heart rate mislead before induction?",
+  "back": "Beta blockers may blunt tachycardia despite significant shock.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Older adult induction dose approach?",
+  "back": "Reduce induction agent dose; keep paralytic dose full; expect slower onset.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Typical etomidate dose for intubation?",
+  "back": "About 0.2 to 0.3 mg/kg, often at the lower end in older adults.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Rocuronium dose for rapid sequence intubation?",
+  "back": "About 1.2 mg/kg.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "When is succinylcholine contraindicated?",
+  "back": "Hyperkalemia risk: immobility, stroke or cord injury over about 72 hours, burns or crush, neuromuscular disease, malignant hyperthermia history.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Sugammadex dose for immediate rocuronium reversal?",
+  "back": "16 mg/kg, not a substitute for a failed airway plan.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Minimum preoxygenation approach?",
+  "back": "At least 3 minutes of tidal breathing or 8 vital capacity breaths.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Nasal cannula flow for apneic oxygenation?",
+  "back": "About 15 L per minute during laryngoscopy.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Gold standard for confirming tube position?",
+  "back": "Sustained waveform capnography.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Usual tube depth at the teeth for older men and women?",
+  "back": "About 23 cm for men and 21 cm for women.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Endotracheal cuff pressure target?",
+  "back": "20 to 30 cm of water.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Predicted body weight formula?",
+  "back": "Men 50 kg, women 45.5 kg at 5 feet, plus 2.3 kg per inch above.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Initial tidal volume and plateau limit after intubation?",
+  "back": "About 6 mL per kg predicted body weight; plateau 30 cm water or less.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Preferred sedation strategy after intubation in older adults?",
+  "back": "Analgesia first; light sedation with propofol or dexmedetomidine, avoid benzodiazepines.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 11,
+  "front": "Push-dose phenylephrine and epinephrine ranges?",
+  "back": "Phenylephrine 50 to 200 mcg; epinephrine 5 to 20 mcg.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Where does oxygen go after total laryngectomy?",
+  "back": "Only to the neck stoma; mouth and lungs are disconnected.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Unknown neck opening in a hypoxic patient: oxygen where?",
+  "back": "Both face and neck while airflow is assessed.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "First actions for a distressed tracheostomy patient?",
+  "back": "Remove attachments, remove inner cannula, then try passing a suction catheter.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Suction catheter will not pass and patient is distressed: next?",
+  "back": "Deflate the cuff, oxygenate face and stoma, reassess; remove the tube if still failing.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Why is a speaking valve on an inflated cuff dangerous?",
+  "back": "The patient cannot exhale.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Time for a surgical tracheostomy stoma to mature?",
+  "back": "About 7 days; percutaneous stomas often 10 to 14 days or longer.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Recent tracheostomy falls out: what is safest?",
+  "back": "Call surgery, oxygenate and intubate from above; avoid blind reinsertion.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Resistance on reinsertion of a mature tube: what to do?",
+  "back": "Do not force; use a smaller tube over a catheter or bougie.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "When is a tracheoinnominate artery fistula most likely?",
+  "back": "Within about the first 3 to 4 weeks after placement.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "What is a sentinel bleed?",
+  "back": "A small early bleed that may precede massive arterial hemorrhage.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "First measure for massive tracheostomy bleeding?",
+  "back": "Hyperinflate the cuff, call surgery, secure the airway and resuscitate.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "What is the Utley maneuver?",
+  "back": "A finger in the stoma compresses the artery against the back of the sternum.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Suction limits for tracheostomy care?",
+  "back": "Catheter no more than half the tube ID, about 10 seconds, 80 to 120 mmHg.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Voice prosthesis has fallen out: what is urgent?",
+  "back": "Hold the puncture open with a catheter and locate the device, which may be aspirated.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "What tube must a ventilated tracheostomy patient have?",
+  "back": "A cuffed tube, cuff 20 to 30 cm of water.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 12,
+  "front": "Spare tubes to keep at a tracheostomy bedside?",
+  "back": "Same size and one size smaller, with obturator.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Where should posterior thoracentesis avoid the spine and why?",
+  "back": "Stay at least 6 cm lateral; intercostal arteries become tortuous with age and can drop into the interspace.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Needle position relative to the rib for pleural procedures?",
+  "back": "Pass over the upper border of the lower rib, avoiding the neurovascular bundle under the upper rib.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Light's criteria: name the three thresholds.",
+  "back": "Protein ratio above 0.5, LDH ratio above 0.6, or pleural LDH above two thirds of serum upper limit.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Test when diuretics may falsely suggest an exudate?",
+  "back": "Serum to pleural albumin gradient above 1.2 g/dL favors a transudate.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Pleural pH and glucose values suggesting complicated parapneumonic effusion?",
+  "back": "pH below 7.20 or glucose below 60 mg/dL, needing drainage with antibiotics.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Usual single session limit for therapeutic thoracentesis?",
+  "back": "About 1.5 L, stopping sooner for cough, chest tightness, breathlessness, or hypotension.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Borders of the triangle of safety for chest drains?",
+  "back": "Lateral edge of pectoralis major, lateral edge of latissimus dorsi, and a line near the fifth intercostal space.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Usual catheter size for pneumothorax by Seldinger method?",
+  "back": "A small bore 8 to 14 French catheter.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "What should never be done to a bubbling chest drain?",
+  "back": "Do not clamp it; clamping can create tension pneumothorax.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Sites for decompressing tension pneumothorax?",
+  "back": "Fourth or fifth intercostal space anterior to mid-axillary line, or second space midclavicular line.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Traditional output triggers for operative review after traumatic hemothorax?",
+  "back": "About 1,500 mL initially, or about 200 mL per hour for 2 to 4 hours.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Meaning of loss of swing in the water seal chamber?",
+  "back": "Blocked, kinked, or displaced tube, or a fully expanded lung.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Presentation of reexpansion pulmonary edema?",
+  "back": "Cough, frothy sputum, and hypoxemia on the drained side after large or long-standing drainage.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Option for recurrent malignant effusion in a patient wishing to stay home?",
+  "back": "Tunneled indwelling pleural catheter drained at home, with breathlessness medicines.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Why is secondary pneumothorax in older adults treated actively?",
+  "back": "Underlying lung disease leaves little reserve, so drainage and admission are usual.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 13,
+  "front": "Pleural fluid hematocrit defining hemothorax?",
+  "back": "At least half of the blood hematocrit.",
+  "domain": "airway_breathing"
+ },
+ {
+  "chapter": 14,
+  "front": "Preferred maximum catheter to vein diameter ratio?",
+  "back": "About 45 percent, to limit thrombosis.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Minimum vein diameter favored for ultrasound-guided cannulation?",
+  "back": "At least 4 mm, ideally at a depth of about 0.3 to 1.5 cm.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Technique to keep the true needle tip visible in short axis?",
+  "back": "Walk the probe forward: move until the dot vanishes, then advance until it reappears.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Arm veins to protect in advanced kidney disease?",
+  "back": "Preserve them for dialysis access; use hand veins and avoid PICCs when possible.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Antidote for vasopressor extravasation and typical dose?",
+  "back": "Phentolamine 5 to 10 mg in 10 mL saline infiltrated into the area.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Is peripheral norepinephrine acceptable before a central line?",
+  "back": "Yes, as a short bridge through a good proximal vein with frequent site checks.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "AHA access order in adult cardiac arrest?",
+  "back": "Try intravenous access first; use intraosseous if IV fails or is not feasible.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Arm position for proximal humeral IO insertion?",
+  "back": "Adducted, elbow at side, forearm internally rotated, for example hand over umbilicus.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Proximal tibial IO landmark in an adult?",
+  "back": "About 2 cm medial to the tibial tuberosity on the flat surface, at 90 degrees.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Check before drilling an IO needle for adequate length?",
+  "back": "At least one black depth line (5 mm mark) still shows above the skin.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Key IO contraindications in older adults?",
+  "back": "Fracture, infection, prosthetic joint or hardware, recent IO in the same bone, unclear landmarks.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Analgesia for IO infusion in an awake adult?",
+  "back": "Preservative free 2 percent lidocaine, commonly 40 mg over 120 seconds, dwell, flush, then 20 mg.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "When should an IO needle be removed?",
+  "back": "When reliable access exists, generally within 24 hours unless approval and policy allow longer.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Typical subcutaneous fluid rate and daily volume per site?",
+  "back": "About 1 mL per minute, up to roughly 1,500 mL per site over 24 hours.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "What is a midline catheter?",
+  "back": "A longer upper arm catheter with its tip at or below the axilla; it is not central.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 14,
+  "front": "Sign an IO infusion must stop?",
+  "back": "Limb swelling or a tense compartment, suggesting extravasation or compartment syndrome.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Why is a long triple lumen line poor for rapid resuscitation?",
+  "back": "Long narrow lumens resist flow; short wide catheters or introducer sheaths flow faster.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Central site to avoid in advanced kidney disease?",
+  "back": "Subclavian, because central stenosis can destroy future dialysis access.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Central site with higher infection and thrombosis risk in adults?",
+  "back": "Femoral.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Before dilating, how is venous wire position confirmed?",
+  "back": "Ultrasound in two views; if doubt, transduce pressure through a small catheter.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Action if a large dilator enters the carotid artery?",
+  "back": "Leave it in place and call vascular surgery or interventional radiology.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Typical right internal jugular insertion depth in adults?",
+  "back": "About 13 to 16 cm, less in small or kyphotic patients.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Bubble test supporting correct central line position?",
+  "back": "Agitated saline appears in the right atrium within about 2 seconds.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Management of suspected venous air embolism?",
+  "back": "Occlude entry, 100 percent oxygen, left lateral head down, aspirate the catheter, support circulation.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Where is the arterial transducer leveled?",
+  "back": "Phlebostatic axis: fourth intercostal space at the mid-axillary line.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Effect of transducer placed below the heart?",
+  "back": "Falsely high pressure reading.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Features of an underdamped arterial trace?",
+  "back": "Ringing spikes and many oscillations; systolic overestimated, MAP more reliable.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Normal square wave flush test result?",
+  "back": "One or two oscillations before the waveform returns.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "MAP range acceptable in patients 65 and older on vasopressors?",
+  "back": "About 60 to 65 mmHg with good perfusion; usual starting target about 65.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Pressure bag setting for an arterial line?",
+  "back": "300 mmHg, giving about 3 mL per hour of flush.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Value of the modified Allen test before radial cannulation?",
+  "back": "It predicts ischemia poorly; use ultrasound if concerned.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 15,
+  "front": "Sign of retroperitoneal bleed after high femoral puncture?",
+  "back": "Back or flank pain, falling hemoglobin, and hypotension, sometimes without visible bruise.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Adult compression rate and depth?",
+  "back": "100 to 120 per minute, at least 5 cm and not more than about 6 cm.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Ventilation rate with an advanced airway during CPR?",
+  "back": "1 breath every 6 seconds, with continuous compressions.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Epinephrine dose in cardiac arrest?",
+  "back": "1 mg IV or IO every 3 to 5 minutes.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Amiodarone dosing for refractory VF or pulseless VT?",
+  "back": "300 mg, then 150 mg.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Lidocaine alternative dosing in refractory VF?",
+  "back": "1 to 1.5 mg/kg, then 0.5 to 0.75 mg/kg.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Are bicarbonate and calcium routine in arrest?",
+  "back": "No; reserve for hyperkalemia and specific toxins.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Name the Hs of reversible arrest causes.",
+  "back": "Hypovolemia, hypoxia, hydrogen ion, hypo or hyperkalemia, hypothermia.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Name the Ts of reversible arrest causes.",
+  "back": "Tension pneumothorax, tamponade, toxins, thrombosis (pulmonary or coronary).",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Maximum pulse check or ultrasound pause target?",
+  "back": "Under 10 seconds.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "ETCO2 finding that may support termination?",
+  "back": "Below 10 mmHg after about 20 minutes in an intubated patient, combined with other factors.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Pad placement near an implanted device?",
+  "back": "At least 8 cm from the generator.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Post ROSC oxygen saturation and MAP targets?",
+  "back": "Saturation 90 to 98 percent and MAP at least 65 mmHg.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Post ROSC temperature control for comatose adults?",
+  "back": "32 to 37.5 degrees Celsius for at least 36 hours, preventing fever.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Earliest multimodal neuroprognostication timing?",
+  "back": "No sooner than about 72 hours after normothermia, with sedation cleared.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "What does a POLST form provide?",
+  "back": "A portable medical order about CPR and treatment that clinicians can act on under state law.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 16,
+  "front": "Does a DNR order forbid other treatment?",
+  "back": "No; it addresses CPR, not antibiotics, oxygen, or other care unless declined.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Signs of instability in tachyarrhythmia?",
+  "back": "Hypotension, altered mental status, shock, ischemic chest pain, or acute heart failure.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Rhythms needing unsynchronized shock?",
+  "back": "Ventricular fibrillation, pulseless VT, and polymorphic VT.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Initial biphasic energy for AF cardioversion?",
+  "back": "200 J is reasonable.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Common starting energy for monomorphic VT with a pulse?",
+  "back": "100 J.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "AF duration threshold requiring anticoagulation or TEE before elective cardioversion?",
+  "back": "48 hours or more, or unknown duration.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Anticoagulation duration around elective cardioversion?",
+  "back": "At least 3 weeks before (or TEE) and at least 4 weeks after.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Reduced adenosine first dose and who gets it?",
+  "back": "3 mg with a central line, heart transplant, dipyridamole, or carbamazepine.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Atropine dose for symptomatic bradycardia?",
+  "back": "1 mg every 3 to 5 minutes, maximum 3 mg.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "How is transcutaneous pacing capture confirmed?",
+  "back": "Femoral pulse, oximetry waveform, ETCO2 rise, or ultrasound showing contraction.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Preferred site for temporary transvenous pacing?",
+  "back": "Right internal jugular vein.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Transvenous pacing output relative to threshold?",
+  "back": "2 to 3 times threshold, ideally with threshold under 1 mA.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Magnet effect on a pacemaker?",
+  "back": "Usually asynchronous pacing at a manufacturer and battery dependent rate.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Magnet effect on an ICD?",
+  "back": "Suspends tachycardia therapy; pacing is usually unchanged.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Definition of electrical storm?",
+  "back": "Three or more separate VT or VF episodes within 24 hours.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "Drugs to avoid in AF with pre-excitation?",
+  "back": "Adenosine, beta blockers, calcium channel blockers, digoxin, and IV amiodarone.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 17,
+  "front": "How to assess pressure in an LVAD patient?",
+  "back": "Doppler mean pressure with a cuff; listen for pump hum and check controller.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Three main causes of obstructive shock fixed by bedside procedure or drug",
+  "back": "Cardiac tamponade, tension pneumothorax, and massive pulmonary embolism; also consider auto-PEEP in ventilated patients.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Why can a 'normal' blood pressure mislead in older tamponade?",
+  "back": "Chronic hypertension raises the baseline, so 105 systolic may be profound hypotension; beta blockers also hide tachycardia.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Pericardial vs pleural fluid on parasternal long axis",
+  "back": "Pericardial fluid tracks in front of the descending aorta; left pleural fluid lies behind it.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Early echo sign of tamponade, and the more specific one",
+  "back": "Right atrial systolic collapse appears early; right ventricular diastolic collapse is more specific.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Low voltage thresholds on ECG",
+  "back": "QRS under 5 mm in all limb leads or under 10 mm in all chest leads.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Volume of acute versus chronic effusion that can cause tamponade",
+  "back": "Acute bleeding of 100 to 200 mL can; chronic effusions may exceed 1 liter first.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Fluid strategy while preparing to drain tamponade",
+  "back": "Cautious 250 to 500 mL crystalloid boluses with lung ultrasound between them; norepinephrine as a bridge.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Greatest hazard of intubating a patient in tamponade",
+  "back": "Loss of sympathetic tone plus positive pressure cuts venous return and can cause arrest.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "How to confirm a pericardial needle tip before dilating",
+  "back": "Inject agitated saline and confirm bubbles in the pericardial space rather than a cardiac chamber.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Why limit first drainage of a large chronic effusion to about 1 liter?",
+  "back": "To lower the risk of pericardial decompression syndrome with ventricular failure and pulmonary edema.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Pericardiocentesis in type A aortic dissection",
+  "back": "Surgery is treatment; minimal controlled aspiration only as a bridge when arrest is imminent.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Vessel at risk with parasternal pericardiocentesis",
+  "back": "Internal thoracic (mammary) artery, about 1 to 2 cm lateral to the sternal edge.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Preferred adult needle decompression site and catheter length",
+  "back": "Fourth or fifth intercostal space anterior to the midaxillary line; about 8 cm catheter.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "First step for sudden auto-PEEP hypotension on a ventilator",
+  "back": "Disconnect the circuit to allow exhalation, then lower the rate and lengthen expiration.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Absolute contraindications to fibrinolysis (examples)",
+  "back": "Prior intracranial hemorrhage, ischemic stroke within 3 months, intracranial tumor or malformation, active bleeding, suspected dissection.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 18,
+  "front": "Echo pattern suggesting massive PE",
+  "back": "Dilated right ventricle, flattened septum, small left ventricle, full inferior vena cava.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "First measure for epistaxis",
+  "back": "Sit upright leaning forward, clear clots, apply vasoconstrictor, compress soft lower nose 10 to 15 minutes.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Where do most nosebleeds arise?",
+  "back": "Little's area (Kiesselbach plexus) on the anterior septum.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Signs of posterior epistaxis",
+  "back": "Bilateral bleeding, blood down the throat despite good anterior pressure, or failed anterior packing.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Silver nitrate cautery: septal warning",
+  "back": "Do not cauterize both sides of the septum at the same level; risk of perforation.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Preferred packing for patients on antithrombotics",
+  "back": "Resorbable packing, because removing nonresorbable packs can restart bleeding.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Evidence on topical tranexamic acid for epistaxis",
+  "back": "A large UK trial did not show reduced need for anterior packing; adjunct only.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Posterior double-balloon inflation order",
+  "back": "Inflate posterior balloon first, pull forward to seat, then inflate anterior balloon.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "When is nasal packing by blind passage contraindicated?",
+  "back": "Facial trauma or suspected skull base fracture.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Disposition with posterior packing",
+  "back": "Admit to a monitored bed with continuous pulse oximetry; avoid NSAIDs and sedatives.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Reversal for life-threatening bleeding on warfarin",
+  "back": "4-factor PCC plus vitamin K 5 to 10 mg intravenously.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Reversal agent for dabigatran",
+  "back": "Idarucizumab 5 g intravenously.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Reversal of apixaban or rivaroxaban in the US",
+  "back": "4-factor PCC by protocol; andexanet alfa was withdrawn in December 2025.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Apixaban dose reduction criteria for atrial fibrillation",
+  "back": "Two of three: age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Tourniquet placement and timing",
+  "back": "5 to 7 cm proximal to wound, not on a joint; record time; aim under 2 hours.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Bleeding dialysis fistula: first action",
+  "back": "Firm focused fingertip pressure on the puncture point; avoid tight wraps.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 19,
+  "front": "Trauma tranexamic acid dose",
+  "back": "1 g over 10 minutes within 3 hours of injury, then 1 g over 8 hours.",
+  "domain": "circulation_resuscitation"
+ },
+ {
+  "chapter": 20,
+  "front": "Systolic pressure warning threshold for age 65 and older in trauma",
+  "back": "Below 110 mm Hg may indicate shock.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Two problems to work up after a fall",
+  "back": "The injuries and the cause of the fall, in parallel.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Head CT in older adults on anticoagulants who strike the head",
+  "back": "Obtain CT even with a normal examination, per usual practice.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Canadian CT Head Rule and anticoagulation",
+  "back": "Anticoagulated patients are excluded from the rule; image on their own risk.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Canadian C-Spine Rule and age",
+  "back": "Age 65 or older is a high-risk factor mandating imaging.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "NEXUS in older adults",
+  "back": "Less sensitive; injury may occur without midline tenderness.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Most common cervical fracture type to remember in older adults",
+  "back": "Odontoid fracture of C2.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Central cord syndrome pattern",
+  "back": "Arms weaker than legs after hyperextension of a spondylotic neck.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Back pain with ankylosing spondylitis after minor fall",
+  "back": "CT of the involved spine, MRI, immobilize in position of comfort.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Spinal motion restriction for a kyphotic patient",
+  "back": "Pad to preexisting alignment; do not force the neck straight.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Why remove backboards early?",
+  "back": "They cause pain and pressure injury and are extrication tools, not treatment.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Harms of rigid cervical collars in older adults",
+  "back": "Skin ulcers, aspiration, dysphagia, possibly raised intracranial pressure.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Cannot bear weight with negative hip films",
+  "back": "Obtain CT or MRI for occult fracture.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Tests after a long lie",
+  "back": "Creatine kinase, creatinine, temperature, glucose, ECG; check pressure injuries.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Timed Up and Go cutoff suggesting higher fall risk",
+  "back": "12 seconds or longer.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 20,
+  "front": "Rib fracture care in older adults",
+  "back": "Scheduled acetaminophen, regional block, incentive spirometry, early mobility, admission for multiple fractures.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Time target for hip fracture surgery",
+  "back": "Within 24 to 48 hours is associated with better outcomes.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Typical leg position in displaced hip fracture",
+  "back": "Shortened and externally rotated.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Best test for occult hip fracture",
+  "back": "MRI; CT is a reasonable alternative.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Garden classification stages",
+  "back": "I and II nondisplaced; III and IV displaced femoral neck fractures.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Conservative plain bupivacaine ceiling",
+  "back": "About 2 mg/kg; some references 2.5 mg/kg, maximum near 175 mg.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Lipid emulsion dosing for local anesthetic toxicity",
+  "back": "20 percent: 1.5 mL/kg bolus then 0.25 mL/kg per minute (lean weight).",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Pain scale for advanced dementia",
+  "back": "PAINAD: breathing, vocalization, face, body language, consolability.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Posterior prosthetic dislocation leg position",
+  "back": "Shortened, flexed, adducted, internally rotated.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Must-do before prosthetic hip reduction",
+  "back": "Radiographs and sciatic nerve (dorsiflexion, sensation) check.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Film finding that needs surgery, not repeated closed reduction",
+  "back": "Dual-mobility intraprosthetic dislocation or component failure or periprosthetic fracture.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Captain Morgan maneuver",
+  "back": "Knee under patient's flexed knee, foot on stretcher, lift by plantarflexion with pelvis stabilized.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Posterior hip precautions",
+  "back": "No flexion past 90 degrees, no crossing midline, no internal rotation.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Sedation dosing style in the older patient",
+  "back": "Small slow increments, such as propofol 0.5 mg/kg then 0.25 mg/kg.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Thigh pain on long-term bisphosphonate",
+  "back": "Image whole femur, both sides, for atypical femoral fracture.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 21,
+  "front": "Native hip dislocation urgency",
+  "back": "Reduce within about 6 hours to protect femoral head blood supply.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Radiographs before shoulder reduction in older adults",
+  "back": "Yes, to find fractures and chronic dislocation.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Dislocation with surgical neck fracture",
+  "back": "Do not attempt closed reduction in the emergency department.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Chronic shoulder dislocation threshold",
+  "back": "Out more than about 3 weeks: refer, do not reduce in the department.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Signs of axillary artery injury",
+  "back": "Pulse deficit, cold hand, expanding axillary swelling, bruit.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Axillary nerve test",
+  "back": "Sensation over lateral upper arm and gentle deltoid contraction.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Inability to abduct after reduction in an older adult",
+  "back": "Suspect rotator cuff tear; reassess and image within 1 to 2 weeks.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Intra-articular lidocaine dose for shoulder",
+  "back": "10 to 20 mL of 1 percent, within about 4.5 mg/kg; wait 10 to 15 minutes.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Shoulder maneuvers to avoid in osteoporotic bone",
+  "back": "Kocher leverage and foot-in-axilla traction.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Interscalene block caution",
+  "back": "Nearly universal ipsilateral phrenic paralysis at standard volumes.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Terrible triad of the elbow",
+  "back": "Dislocation with radial head and coronoid fractures; usually surgical.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Splint position after elbow reduction",
+  "back": "About 90 degrees flexion; early motion in about 5 to 10 days under orthopedic direction.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Hematoma block for distal radius",
+  "back": "About 10 mL of 1 percent lidocaine after aspirating blood; wait 10 minutes.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Operative versus nonoperative distal radius care after 65",
+  "back": "Surgery does not improve long-term patient-reported outcomes for most.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Acute carpal tunnel after wrist fracture",
+  "back": "Progressive median numbness and pain: loosen splint and get urgent surgical review.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 22,
+  "front": "Sling duration after shoulder reduction in older adults",
+  "back": "About 1 week, then early range-of-motion exercises.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Why use a splint rather than a closed cast for a fresh injury in an older adult?",
+  "back": "A splint is not circumferential, so it leaves room for swelling and lowers compartment and pressure injury risk.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "What water temperature should be used for plaster splints?",
+  "back": "Room temperature to slightly cool; warm water, thick slabs, and insulation under the splint raise heat and burn risk.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Usual plaster thickness for adult upper and lower limbs?",
+  "back": "About 8 to 10 layers for the arm and 12 to 15 layers for the leg.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "What is the intrinsic plus (safe) hand position?",
+  "back": "Wrist extended 20 to 30 degrees, metacarpophalangeal joints flexed 70 to 90 degrees, interphalangeal joints straight.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "At what angle should the ankle be splinted?",
+  "back": "90 degrees, to avoid Achilles contracture.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "What risk comes with holding the wrist in forced flexion and ulnar deviation (Cotton-Loder)?",
+  "back": "Raised carpal tunnel pressure and acute median nerve compression.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Earliest key sign of compartment syndrome under a splint?",
+  "back": "Pain out of proportion that increases despite immobilization, with pain on passive stretch.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Does a palpable pulse exclude compartment syndrome?",
+  "back": "No. Pulselessness is a very late finding.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "What delta pressure is commonly used to favor fasciotomy?",
+  "back": "Diastolic pressure minus compartment pressure of 30 mmHg or less.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Where should the limb be held when compartment syndrome is suspected?",
+  "back": "At heart level after releasing all constricting layers; high elevation reduces arterial inflow.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Should routine skin traction be used for a suspected hip fracture?",
+  "back": "No. It gives little pain relief and can tear fragile skin; use positioning and nerve block.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Management of a nondisplaced radial head fracture without motion block?",
+  "back": "Brief sling and early active motion to prevent elbow stiffness.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "AAOS finding on distal radius surgery at age 65 and older?",
+  "back": "Operative treatment does not give better long-term patient-reported outcomes than nonoperative care.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "Safe cast saw technique on thin skin?",
+  "back": "Short in-and-out strokes without dragging, check blade heat, use a protective strip if available.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 23,
+  "front": "What should happen after any fragility fracture?",
+  "back": "Search for the cause of the fall and arrange bone health (osteoporosis) assessment.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Why aspirate before antibiotics in a stable patient with a hot joint?",
+  "back": "Antibiotics can make synovial and blood cultures falsely negative.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Is therapeutic anticoagulation a contraindication to diagnostic arthrocentesis?",
+  "back": "Usually not; bleeding is uncommon on warfarin or DOACs. Use careful technique and pressure.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Most important local contraindication to arthrocentesis?",
+  "back": "Cellulitis or infected skin over the planned needle path.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Normal synovial white cell count?",
+  "back": "Fewer than 200 cells per microliter.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Synovial count and differential that strongly suggest septic arthritis?",
+  "back": "Above 50,000 per microliter with neutrophil predominance; lower counts do not exclude it.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Appearance of monosodium urate crystals?",
+  "back": "Needle shaped, strongly negatively birefringent, yellow when parallel to the slow axis.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Appearance of calcium pyrophosphate crystals?",
+  "back": "Rhomboid or short rods, weakly positively birefringent, blue when parallel.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Do crystals in joint fluid exclude infection?",
+  "back": "No. Crystals and bacteria can coexist.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Which tube preserves synovial cells for counting?",
+  "back": "EDTA. Add fluid to blood culture bottles to raise culture yield.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "2018 consensus synovial thresholds supporting chronic prosthetic joint infection?",
+  "back": "White cells above 3,000 per microliter and neutrophils above 80 percent.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Entry site for posterior shoulder aspiration?",
+  "back": "About 2 cm below and 1 to 2 cm medial to the posterolateral acromion, aiming toward the coracoid.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Entry site for elbow aspiration?",
+  "back": "Lateral soft spot between lateral epicondyle, radial head, and olecranon, elbow flexed 90 degrees.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Low-dose colchicine regimen for gout flare?",
+  "back": "1.2 mg then 0.6 mg 1 hour later, ideally within 36 hours, adjusted for kidneys and interactions.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "Typical triamcinolone acetonide dose for a knee?",
+  "back": "20 to 40 mg intra-articularly, after infection is excluded.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 24,
+  "front": "When does a postinjection flare usually settle, and what if it persists?",
+  "back": "Within 48 to 72 hours; persistent or worsening symptoms need repeat aspiration for infection.",
+  "domain": "trauma_musculoskeletal"
+ },
+ {
+  "chapter": 25,
+  "front": "Why does older skin tear easily?",
+  "back": "Thin epidermis, flattened rete ridges, less collagen and fat, and fragile vessels.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "ISTAP Type 1 skin tear?",
+  "back": "No skin loss: a linear or flap tear where the flap can cover the wound bed.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "ISTAP Type 2 and Type 3 skin tears?",
+  "back": "Type 2 is partial flap loss; Type 3 is total flap loss with the whole bed exposed.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Preferred dressing for a skin tear?",
+  "back": "Nonadherent silicone mesh or foam, without tape on fragile skin, with an arrow showing removal direction.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "How long should pressure be held on a bleeding wound?",
+  "back": "A firm, uninterrupted 10 to 15 minutes.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Maximum lidocaine dose with and without epinephrine?",
+  "back": "7 mg per kg (500 mg) with; 4.5 mg per kg (300 mg) without; less in frail patients.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Tetanus booster interval for clean and for contaminated wounds?",
+  "back": "10 years or more for clean minor wounds; 5 years or more for dirty wounds.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "When is tetanus immune globulin given?",
+  "back": "Unknown or fewer than 3 prior doses with a wound that is not clean and minor; 250 units IM.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Antibiotic of choice for cat bite prophylaxis?",
+  "back": "Amoxicillin-clavulanate 875/125 mg twice daily; avoid 875 mg strength if creatinine clearance is below 30.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "How to suture thin skin so stitches do not cut through?",
+  "back": "Lay adhesive strips across the wound and tie loose sutures over them.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Warning signs that a pretibial hematoma threatens skin?",
+  "back": "Tense, shiny, dusky or blistered skin, growing swelling, numbness, or disproportionate pain.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Management of an auricular hematoma?",
+  "back": "Drain and apply a bolster dressing to prevent cartilage necrosis and deformity.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "What is a Morel-Lavallee lesion?",
+  "back": "Closed shearing injury separating skin and fat from deep fascia, filled with blood and fluid.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Should anticoagulation be reversed for a minor controllable wound?",
+  "back": "No. Reserve reversal for life or organ threatening bleeding.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 25,
+  "front": "Bruising patterns that prompt elder abuse screening?",
+  "back": "Ears, neck, torso, inner arms, patterned marks, mixed healing stages, or a history that does not fit.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Ultrasound finding in cellulitis versus abscess?",
+  "back": "Cellulitis shows cobblestoning; abscess shows an irregular fluid pocket, often with swirling debris.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Why use Doppler before incising a groin swelling after catheterization?",
+  "back": "To exclude a pseudoaneurysm or infected graft that must not be incised.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Clinical clues to necrotizing soft tissue infection?",
+  "back": "Pain out of proportion, rapid spread, bullae, dusky or numb skin, crepitus, gas, toxicity.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Which diabetes drug class is associated with Fournier gangrene?",
+  "back": "SGLT2 inhibitors.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Empiric antibiotics for suspected necrotizing infection?",
+  "back": "Vancomycin plus piperacillin-tazobactam, plus clindamycin or linezolid to suppress toxin.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Is packing needed for a small simple abscess?",
+  "back": "Often not under about 5 cm; loop drainage is a less painful option for larger cavities.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Why inject a field block rather than into the pus?",
+  "back": "Local anesthetic works poorly in acidic infected tissue; surrounding healthy skin anesthetizes better.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Main risks of trimethoprim-sulfamethoxazole in older adults?",
+  "back": "Hyperkalemia, raised warfarin effect, hypoglycemia with sulfonylureas; dose reduce at low creatinine clearance.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Doxycycline dosing and precaution?",
+  "back": "100 mg twice daily, no kidney adjustment; take with water and remain upright 30 minutes.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "NPIAP stage 3 versus stage 4 pressure injury?",
+  "back": "Stage 3 exposes fat; stage 4 exposes or allows palpation of fascia, muscle, tendon, or bone.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "What is a deep tissue pressure injury?",
+  "back": "Persistent nonblanchable deep red, maroon, or purple discoloration, or a blood-filled blister.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Are pressure injury stages reversed during healing?",
+  "back": "No. A healing stage 4 injury stays stage 4.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Management of a stable dry heel eschar?",
+  "back": "Leave intact, offload, monitor, and assess arterial supply.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Ankle-brachial index values that are abnormal?",
+  "back": "Below 0.9 suggests arterial disease; above 1.40 suggests noncompressible arteries.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 26,
+  "front": "Why not swab the surface of a chronic wound to choose antibiotics?",
+  "back": "It reflects colonization, not the invading organism.",
+  "domain": "skin_soft_tissue"
+ },
+ {
+  "chapter": 27,
+  "front": "How may urinary retention present in an older adult?",
+  "back": "Agitation, delirium, falls, or new overflow incontinence, sometimes without complaint of pain.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Common drug classes causing retention?",
+  "back": "Anticholinergics, opioids, alpha-agonist decongestants, benzodiazepines, and some antidepressants and antipsychotics.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Ultrasound bladder volume formula?",
+  "back": "Length x width x height x 0.52.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Red flags for cauda equina with retention?",
+  "back": "New back pain, leg weakness, saddle numbness, reduced anal tone, bowel dysfunction.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Catheter choice for an enlarged prostate?",
+  "back": "16 to 18 French coude catheter, tip pointing up, after generous lidocaine gel.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "When should the catheter balloon be inflated in men?",
+  "back": "Only after advancing to the bifurcation with urine return; stop if pain or resistance.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "What must be done before catheterizing a patient with an artificial urinary sphincter?",
+  "back": "Urology must deactivate the device to prevent urethral erosion.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Test before catheterizing with blood at the meatus after trauma?",
+  "back": "Retrograde urethrogram with urology input.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "How to prevent paraphimosis after catheterization?",
+  "back": "Return the foreskin to its natural position over the glans.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Definition of post-obstructive diuresis?",
+  "back": "Urine output above 200 mL per hour for 2 consecutive hours or more than 3 L in 24 hours.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Fluid replacement in post-obstructive diuresis?",
+  "back": "About half of hourly output with half-normal saline if needed, adjusted to labs and heart function.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Should a bladder be drained slowly by clamping?",
+  "back": "No. Drain completely; clamping only prolongs discomfort.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "How soon does a suprapubic tract mature and close?",
+  "back": "Mature at about 4 to 6 weeks; can close within hours once the catheter is out.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Should catheter bacteriuria without symptoms be treated?",
+  "back": "No. Treat only symptomatic infection, culturing from a freshly replaced catheter.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 27,
+  "front": "Precaution when starting tamsulosin in an older man?",
+  "back": "Warn of orthostatic dizziness and falls; ask about planned cataract surgery (floppy iris syndrome).",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Reference method to confirm a blindly placed NG tube?",
+  "back": "Chest and upper abdomen radiograph showing a midline course crossing the diaphragm, tip below the left hemidiaphragm.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Is epigastric air auscultation acceptable to confirm NG position?",
+  "back": "No. Sounds transmit from lung or esophagus and give false reassurance.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "NG aspirate pH that suggests gastric placement?",
+  "back": "5.5 or lower; acid suppression and feeds can raise pH, so higher values need imaging.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Major contraindications to nasal tube insertion after trauma?",
+  "back": "Suspected basilar skull fracture or major midface fracture.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "How is NG insertion depth estimated?",
+  "back": "Measure nose to earlobe to xiphoid, often adding a few centimeters.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Purpose of the vent port on a Salem sump tube?",
+  "back": "Admits air so drainage holes do not suck onto the gastric wall; never clamp or suction it.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Metabolic pattern of heavy gastric suction losses?",
+  "back": "Hypochloremic, hypokalemic metabolic alkalosis, often with low magnesium.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Why decompress before water-soluble contrast in SBO?",
+  "back": "Aspirated hyperosmolar contrast can cause severe pneumonitis and pulmonary edema.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Youngest gastrostomy tract to replace blindly?",
+  "back": "Not younger than about 4 weeks; be cautious up to 6 weeks.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Temporary stent for a mature dislodged gastrostomy?",
+  "back": "A similar or smaller Foley catheter, balloon filled with water, drawn back and secured.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "How is replacement gastrostomy position confirmed when in doubt?",
+  "back": "Radiograph after about 20 to 30 mL water-soluble contrast through the tube, or CT.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Rule for a dislodged jejunostomy tube?",
+  "back": "Do not inflate a balloon in the jejunum; hold the tract with a small catheter and arrange radiology.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "First and second line for a clogged feeding tube?",
+  "back": "Warm water with a 30 to 60 mL syringe, then pancreatic enzyme with sodium bicarbonate.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "Fixed, painful, leaking gastrostomy that will not rotate?",
+  "back": "Buried bumper syndrome: stop feeds and consult gastroenterology.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 28,
+  "front": "AGS position on feeding tubes in advanced dementia?",
+  "back": "Not recommended; offer careful hand feeding instead.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Ascitic fluid count that diagnoses SBP?",
+  "back": "Polymorphonuclear count of 250 cells per cubic millimeter or more.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "How should ascitic fluid culture be collected?",
+  "back": "Inoculate about 10 mL into each blood culture bottle at the bedside.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Albumin dosing in SBP?",
+  "back": "1.5 g per kg at diagnosis and 1 g per kg on day 3, with a third generation cephalosporin.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Albumin replacement after large volume paracentesis?",
+  "back": "6 to 8 g per liter removed when more than 5 liters is drained.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "SAAG value that indicates portal hypertension?",
+  "back": "1.1 g/dL or higher.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Should a liver-related raised INR be corrected before paracentesis?",
+  "back": "No routine correction; it does not predict bleeding well.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Vessel to identify with Doppler before paracentesis?",
+  "back": "Inferior epigastric artery.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Liquid stool in an immobile older adult on opioids suggests?",
+  "back": "Overflow diarrhea around a fecal impaction.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "CT signs of stercoral colitis?",
+  "back": "Fecal ball with bowel wall thickening over about 3 mm and surrounding fat stranding.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Which enema should older adults avoid?",
+  "back": "Sodium phosphate, because of severe phosphate and calcium disturbance and kidney injury.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Hernia type common in older women with high strangulation risk?",
+  "back": "Femoral hernia, below the inguinal ligament.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Persistent obstruction after a hernia seems reduced?",
+  "back": "Think reduction en masse; obtain CT and surgical review.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Bedside aid to reduce a viable prolapsed stoma?",
+  "back": "Granulated sugar to draw out edema, then gentle manual reduction.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "How is the depth of stoma ischemia assessed?",
+  "back": "Lubricated clear test tube in the stoma with a light to inspect mucosa below the fascia.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 29,
+  "front": "Laxatives in an ileostomy patient with cramping and no output?",
+  "back": "Avoid stimulant laxatives; exclude other causes, then gentle saline irrigation for food bolus.",
+  "domain": "abdominal_genitourinary"
+ },
+ {
+  "chapter": 30,
+  "front": "Empirical meningitis antibiotics over age 50?",
+  "back": "Ceftriaxone, vancomycin and ampicillin for Listeria, with dexamethasone.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Dexamethasone dose for suspected bacterial meningitis?",
+  "back": "0.15 mg per kg before or with the first antibiotic dose.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Should antibiotics wait for CT or LP in suspected meningitis?",
+  "back": "No. Draw blood cultures and treat immediately.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "CT before LP: name key triggers.",
+  "back": "Immunocompromise, CNS disease, recent seizure, papilledema, altered consciousness, focal deficit.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Acyclovir dose for suspected herpes encephalitis?",
+  "back": "10 mg per kg every 8 hours, adjusted for kidney function, with hydration.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Interval after a treatment dose of apixaban before LP?",
+  "back": "About 72 hours per regional anesthesia guidance.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Interval after therapeutic low molecular weight heparin before LP?",
+  "back": "About 24 hours; about 12 hours after a prophylactic dose.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Route around calcified midline ligaments?",
+  "back": "Paramedian, 1 to 2 cm lateral, angled medially and cephalad.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "What is the Taylor approach?",
+  "back": "L5 to S1 entry, 1 cm medial and below the posterior superior iliac spine.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Atraumatic needle benefit?",
+  "back": "Lower rate of post dural puncture headache.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "Upper protein value often seen in healthy older CSF?",
+  "back": "Up to about 60 mg/dL.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "CSF to serum glucose ratio suggesting bacterial meningitis?",
+  "back": "Below 0.4.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "New back pain, leg weakness and retention after LP?",
+  "back": "Spinal epidural hematoma: emergency MRI and neurosurgery.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "How long does xanthochromia take to develop reliably?",
+  "back": "About 12 hours after hemorrhage.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 30,
+  "front": "When to abandon bedside LP attempts?",
+  "back": "After about 3 attempts; arrange image guidance and continue empirical therapy.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "First step in a chemical eye splash?",
+  "back": "Immediate copious irrigation, before acuity, to a pH of about 7.0 to 7.4.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "What does a relative afferent pupillary defect signal?",
+  "back": "Major retinal or optic nerve disease.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Signs of acute angle closure?",
+  "back": "Painful red eye, hazy cornea, fixed mid-dilated pupil, halos, vomiting, high pressure.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "When should timolol drops be avoided?",
+  "back": "Asthma, significant COPD, bradycardia, heart block or decompensated heart failure.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "When is pilocarpine used in angle closure?",
+  "back": "After pressure begins to fall, since the ischemic iris may not respond before.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Treatment of orbital compartment syndrome?",
+  "back": "Immediate lateral canthotomy with inferior cantholysis without waiting for CT.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Endpoint of inferior cantholysis?",
+  "back": "Lower lid pulls freely away from the globe.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Main contraindication to lateral canthotomy?",
+  "back": "Suspected globe rupture.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Vision loss with jaw claudication over age 50?",
+  "back": "Giant cell arteritis: start glucocorticoids immediately.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Sudden painless monocular vision loss: which pathway?",
+  "back": "Stroke pathway for possible central retinal artery occlusion.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "How soon should an auricular hematoma be drained?",
+  "back": "Early, ideally within 48 hours, with a bolster dressing.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Why is a button battery in the ear urgent?",
+  "back": "It causes liquefying burns; remove promptly without water or drops.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "First step for a bleeding tooth socket on anticoagulants?",
+  "back": "Firm pressure with tranexamic acid soaked gauze for 20 to 30 minutes.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Direction to reduce anterior jaw dislocation?",
+  "back": "Downward on the lower molar ridge, then backward.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 31,
+  "front": "Lidocaine ceiling without epinephrine?",
+  "back": "About 4.5 mg per kg, maximum 300 mg; use less in frail adults.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Core temperature defining hypothermia?",
+  "back": "Below 35 degrees Celsius.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Temperature ranges for moderate and severe hypothermia?",
+  "back": "Moderate 28 to 32 degrees; severe below 28 degrees.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Which thermometers are unreliable in temperature emergencies?",
+  "back": "Oral, tympanic, temporal and skin; use rectal, bladder or esophageal probes.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "ECG wave associated with hypothermia?",
+  "back": "Osborn or J wave at the end of the QRS complex.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Where is active external warming applied first?",
+  "back": "The trunk, to limit afterdrop and hypotension.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Expected rewarming rate with good technique?",
+  "back": "About 0.5 to 2 degrees Celsius per hour.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Preferred rewarming for severe hypothermic arrest?",
+  "back": "Extracorporeal life support in suitable candidates.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "European guidance on shocks below 30 degrees?",
+  "back": "After 3 shocks, wait until above 30 degrees; one 1 mg epinephrine dose below 30 unless ECLS is imminent.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Potassium suggesting death preceded cooling?",
+  "back": "Above about 12 mmol per liter.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Water temperature for thawing frostbite?",
+  "back": "37 to 39 degrees Celsius for about 15 to 30 minutes, only if no refreeze risk.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Define heat stroke.",
+  "back": "Core temperature above about 40 degrees Celsius with central nervous system dysfunction.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Cooling goal in heat stroke?",
+  "back": "Below about 39 degrees quickly, ideally within 30 minutes; stop near 38.5 to 39.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Do antipyretics or dantrolene treat heat stroke?",
+  "back": "No, neither is effective.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Drug for shivering during cooling?",
+  "back": "Small titrated benzodiazepine doses, for example midazolam 1 mg.",
+  "domain": "neuro_senses_environment"
+ },
+ {
+  "chapter": 32,
+  "front": "Common drugs that impair thermoregulation in older adults?",
+  "back": "Anticholinergics, diuretics, beta blockers, antipsychotics and sedatives.",
+  "domain": "neuro_senses_environment"
+ }
+]
